@@ -6,7 +6,7 @@
 
 A high-performance, recruiter-focused personal portfolio featuring Apple-inspired minimalist aesthetics, dynamic GitHub integration, and impact-driven project narratives. Designed to showcase technical depth, scalability, and design-centric engineering.
 
-[**Live Preview**](https://space-portfolio-git-main-anuragk2025s-projects.vercel.app/)
+[**Live Preview**](https://anurag-s-portfolio-tau.vercel.app/)
 
 ## ✨ Key Features
 
@@ -60,3 +60,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 Built with ❤️ by [Anurag Kaledhonkar](https://www.linkedin.com/in/anurag-kaledhonkar-9148192a7/)
+
+
+[def]: https://anurag-s-portfolio-tau.vercel.app/
