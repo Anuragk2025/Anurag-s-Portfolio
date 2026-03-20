@@ -3,10 +3,9 @@ import { Target, Zap, Shield, Award } from 'lucide-react';
 
 export const About = () => {
   const strengths = [
-    { icon: <Target className="text-brand-primary" />, title: "Strategy-First", desc: "Aligning technical solutions with business goals." },
-    { icon: <Zap className="text-brand-primary" />, title: "Fast Performance", desc: "Optimizing for speed and efficiency at every level." },
-    { icon: <Shield className="text-brand-primary" />, title: "Quality Code", desc: "Writing clean, maintainable, and scalable codebases." },
-    { icon: <Award className="text-brand-primary" />, title: "Award Winning", desc: "Recognized for excellence in design and development." },
+    { icon: <Zap className="text-brand-primary" />, title: "Full-stack Excellence", desc: "Building robust, scalable applications from database to frontend." },
+    { icon: <Target className="text-brand-primary" />, title: "Problem Solving", desc: "Architecting efficient solutions for complex technical challenges." },
+    { icon: <Shield className="text-brand-primary" />, title: "Modern UI/UX Focus", desc: "Crafting polished, Apple-inspired interfaces with a focus on usability." },
   ];
 
   return (
@@ -23,20 +22,19 @@ export const About = () => {
               About Me
             </span>
             <h2 className="text-4xl md:text-5xl mb-8 leading-tight">
-              Passionate about creating <br /> 
-              <span className="text-neutral-500">meaningful digital products.</span>
+              Solving complex problems with <br /> 
+              <span className="text-neutral-500">elegant technical solutions.</span>
             </h2>
-            <div className="space-y-6 text-lg text-text-secondary leading-relaxed font-sans">
+            <div className="space-y-6 text-lg text-text-secondary leading-relaxed font-sans font-light">
               <p>
-                I am a passionate developer dedicated to building immersive digital 
-                experiences that push the boundaries of the web. My work focuses on 
-                the intersection of clean architecture and captivating visual design.
+                I am a Full Stack Developer dedicated to architecting high-performance web 
+                applications. My approach combines deep technical rigor with a keen eye 
+                for minimalist design, ensuring every product is as powerful as it is intuitive.
               </p>
               <p>
-                With a strong foundation in modern frameworks like React and Next.js, 
-                I specialize in creating interactive products—like my signature 
-                Gravity Space Portfolio—that combine complex physics with 
-                Apple-inspired minimalist aesthetics.
+                Specializing in the React ecosystem, I build scalable systems that solve real-world 
+                problems. Whether it's optimizing a database schema or refining a micro-interaction, 
+                my goal is always peak efficiency and professional impact.
               </p>
             </div>
           </motion.div>
@@ -63,7 +61,7 @@ export const About = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1, ease: [0.2, 0, 0, 1], delay: 0.2 }}
-            className="grid grid-cols-1 md:grid-cols-2 gap-4"
+            className="grid grid-cols-1 md:grid-cols-3 gap-6"
           >
             {strengths.map((item, index) => (
               <div key={index} className="p-8 rounded-[32px] border border-neutral-100 dark:border-neutral-800/50 hover:bg-neutral-50 dark:hover:bg-neutral-900/50 transition-all duration-500 group">

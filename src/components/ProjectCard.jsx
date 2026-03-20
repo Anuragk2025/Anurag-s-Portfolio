@@ -65,7 +65,17 @@ export const ProjectCard = ({ project }) => {
             ))}
           </div>
           
-          <h3 className="text-2xl font-semibold mb-4 leading-tight group-hover:text-brand-primary transition-colors duration-500">{project.title}</h3>
+          <h3 className="text-2xl font-semibold mb-2 leading-tight group-hover:text-brand-primary transition-colors duration-500">{project.title}</h3>
+          
+          {project.impact && (
+            <div className="mb-6 p-3 rounded-2xl bg-brand-primary/5 border border-brand-primary/10">
+              <p className="text-[10px] uppercase tracking-wider font-bold text-brand-primary mb-1">Impact</p>
+              <p className="text-sm font-medium italic text-text-primary leading-snug">
+                "{project.impact}"
+              </p>
+            </div>
+          )}
+
           <p className="text-text-secondary text-base font-sans mb-8 flex-grow leading-relaxed font-light">
             {project.description}
           </p>

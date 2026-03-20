@@ -34,21 +34,21 @@ export const Experience = () => {
   const experiences = [
     {
       year: "2023 — Present",
-      role: "Senior Frontend Engineer",
-      company: "Innovate Tech",
-      desc: "Leading the development of high-end design systems and React-based web applications for enterprise clients. Focused on performance and fluid UX."
-    },
-    {
-      year: "2021 — 2023",
-      role: "UI/UX Developer",
-      company: "Creative Studio X",
-      desc: "Architected and built immersive digital experiences using Three.js and Framer Motion. Reduced page load times by 40% through advanced optimization."
-    },
-    {
-      year: "2019 — 2021",
       role: "Full Stack Developer",
-      company: "Startup Pulse",
-      desc: "Developed scalable MERN stack applications for the fintech industry. Worked closely with designers to ensure pixel-perfect implementations."
+      company: "Freelance / Projects",
+      desc: "Architecting and delivering high-end digital products for diverse clients. Specialized in React ecosystems, scalable Node.js backends, and Apple-inspired UI systems."
+    },
+    {
+      year: "2022 — 2023",
+      role: "Software Engineering Intern",
+      company: "Tech Solutions Inc.",
+      desc: "Contributed to core product features using MERN stack. Optimized database queries and improved frontend component reusability, leading to a 20% faster development cycle."
+    },
+    {
+      year: "2021 — 2022",
+      role: "Frontend Developer",
+      company: "WebCraft Studio",
+      desc: "Developed pixel-perfect, responsive interfaces for e-commerce platforms. Implemented advanced animations and ensured cross-browser compatibility across all devices."
     }
   ];
 

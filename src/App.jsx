@@ -7,6 +7,8 @@ import { Experience } from './sections/Experience';
 import { Contact } from './sections/Contact';
 import { Navbar } from './components/Navbar';
 import { CaseStudy } from './pages/CaseStudy';
+import { WhatIBuild } from './sections/WhatIBuild';
+import { CurrentlyWorkingOn } from './sections/CurrentlyWorkingOn';
 import { useEffect, useState } from 'react';
 
 function App() {
@@ -34,7 +36,9 @@ function App() {
               <div className="flex flex-col">
                 <Hero />
                 <About />
+                <WhatIBuild />
                 <Skills />
+                <CurrentlyWorkingOn />
                 <Projects />
                 <Experience />
                 <Contact />

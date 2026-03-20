@@ -15,15 +15,22 @@ export const Contact = () => {
             <span className="text-brand-primary font-semibold tracking-widest uppercase text-sm mb-4 block">
               Contact
             </span>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl mb-8 leading-tight">
-              Let's create something <br />
-              <span className="text-neutral-500">extraordinary together.</span>
-            </h2>
-            <p className="text-lg text-neutral-400 max-w-md font-sans mb-12">
-              Interested in a project or just want to say hello? 
-              I'm always open to discussing new opportunities and 
-              innovative ideas.
-            </p>
+             <h2 className="text-4xl md:text-5xl lg:text-6xl mb-8 leading-tight">
+               Let's build the <br />
+               <span className="text-neutral-500">future together.</span>
+             </h2>
+             <div className="mb-12 inline-flex items-center gap-3 px-4 py-2 bg-brand-primary/10 border border-brand-primary/20 rounded-full">
+               <span className="relative flex h-2 w-2">
+                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-primary opacity-75"></span>
+                 <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-primary"></span>
+               </span>
+               <span className="text-xs font-bold text-brand-primary uppercase tracking-widest">Open to internships & opportunities</span>
+             </div>
+             <p className="text-lg text-neutral-400 max-w-md font-sans mb-12 font-light">
+               I'm currently seeking high-impact roles and innovative projects. 
+               Whether you have a specific internship in mind or just want to 
+               discuss technical architecture, I'd love to connect.
+             </p>
 
             <div className="flex flex-col gap-6">
               <a href="mailto:anuragkaledhonkar11@gmail.com" className="flex items-center gap-4 text-xl hover:text-brand-primary transition-colors">

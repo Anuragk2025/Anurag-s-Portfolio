@@ -33,19 +33,19 @@ export const Skills = () => {
     {
       title: "Frontend",
       icon: <Code size={24} />,
-      skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Three.js"],
+      skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux"],
       delay: 0.1
     },
     {
       title: "Backend",
       icon: <Server size={24} />,
-      skills: ["Node.js", "Express", "PostgreSQL", "MongoDB", "Redis", "Docker"],
+      skills: ["Node.js", "Express", "PostgreSQL", "MongoDB", "GraphQL", "Prisma"],
       delay: 0.2
     },
     {
-      title: "Tools & Design",
+      title: "Tools & DevOps",
       icon: <Palette size={24} />,
-      skills: ["Figma", "Git", "Jest", "Vercel", "AWS", "CI/CD"],
+      skills: ["Git", "Docker", "AWS", "Vercel", "CI/CD", "Jest"],
       delay: 0.3
     }
   ];

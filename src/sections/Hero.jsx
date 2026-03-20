@@ -32,25 +32,41 @@ export const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: [0.2, 0, 0, 1], delay: 0.4 }}
         >
-          <span className="text-brand-primary font-medium tracking-[0.2em] uppercase text-xs mb-6 block opacity-80">
-            Anurag Kaledhonkar | Creative Developer
+          <span className="text-brand-primary font-medium tracking-[0.3em] uppercase text-[10px] mb-8 block opacity-90">
+            Anurag Kaledhonkar | Full Stack Developer
           </span>
-          <h1 className="mb-8 leading-[1.05] tracking-[-0.04em] font-semibold">
-            Building.<br />
-            Scaling.<br />
-            <span className="text-neutral-300 dark:text-neutral-700">Perfecting.</span>
+          <h1 className="mb-10 leading-[1.05] tracking-[-0.05em] font-semibold max-w-4xl mx-auto">
+            Building 
+            <span className="text-neutral-300 dark:text-neutral-700"> scalable </span>
+            applications.<br />
+            Designing
+            <span className="text-neutral-300 dark:text-neutral-700"> modern </span>
+            interfaces.
           </h1>
-          <p className="text-xl text-text-secondary max-w-2xl mx-auto mb-12 leading-relaxed font-sans font-light tracking-wide">
-            Crafting high-end digital experiences with a focus on minimalism, 
-            performance, and professional impact. Inspired by Apple's design philosophy.
+          <p className="text-xl text-text-secondary max-w-2xl mx-auto mb-16 leading-relaxed font-sans font-light tracking-wide">
+            Transforming complex requirements into seamless, recruiter-focused 
+            digital solutions with a focus on clean architecture and high-end aesthetics.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#projects" className="btn-premium bg-brand-primary text-white hover:bg-brand-primary/90 shadow-xl shadow-brand-primary/20">
+
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+            <a href="#projects" className="btn-premium bg-brand-primary text-white hover:bg-brand-primary/90 shadow-lg shadow-brand-primary/20 scale-105">
               View Projects
+              <motion.span 
+                animate={{ x: [0, 5, 0] }} 
+                transition={{ repeat: Infinity, duration: 2 }}
+                className="inline-block ml-2"
+              >
+                →
+              </motion.span>
             </a>
-            <a href="#contact" className="btn-premium glass-card hover:bg-neutral-50 dark:hover:bg-neutral-900">
-              Get in touch
-            </a>
+            <div className="flex items-center gap-4">
+              <a href="/resume.pdf" target="_blank" className="btn-premium border border-neutral-200 dark:border-neutral-800 hover:bg-neutral-50 dark:hover:bg-neutral-900 text-sm">
+                Download Resume
+              </a>
+              <a href="#contact" className="btn-premium bg-black dark:bg-white text-white dark:text-black text-sm">
+                Contact Me
+              </a>
+            </div>
           </div>
         </motion.div>
       </motion.div>

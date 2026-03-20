@@ -7,8 +7,8 @@ import { MOCK_PROJECTS } from '../utils/github';
 export const CaseStudy = () => {
   const { id } = useParams();
   
-  // Find project by ID directly during render
-  const project = MOCK_PROJECTS.find(p => p.id === parseInt(id)) || MOCK_PROJECTS[0];
+  // Find project by slug/id directly from MOCK_PROJECTS
+  const project = MOCK_PROJECTS.find(p => p.id === id) || MOCK_PROJECTS[0];
 
   useEffect(() => {
     window.scrollTo(0, 0);

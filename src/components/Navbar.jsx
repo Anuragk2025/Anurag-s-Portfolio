@@ -7,47 +7,74 @@ export const Navbar = ({ isDarkMode, toggleTheme }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
+  const [activeSection, setActiveSection] = useState('hero');
+
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+      setIsScrolled(window.scrollY > 50);
+      
+      const sections = ['about', 'skills', 'projects', 'experience', 'contact'];
+      const scrollPosition = window.scrollY + 100;
+
+      for (const section of sections) {
+        const element = document.getElementById(section);
+        if (element) {
+          const offsetTop = element.offsetTop;
+          const height = element.offsetHeight;
+          if (scrollPosition >= offsetTop && scrollPosition < offsetTop + height) {
+            setActiveSection(section);
+          }
+        }
+      }
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const navLinks = [
-    { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'About', href: '#about', id: 'about' },
+    { name: 'Skills', href: '#skills', id: 'skills' },
+    { name: 'Projects', href: '#projects', id: 'projects' },
+    { name: 'Experience', href: '#experience', id: 'experience' },
+    { name: 'Contact', href: '#contact', id: 'contact' },
   ];
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'py-4' : 'py-6'}`}>
-      <div className="container mx-auto px-6">
-        <div className={`glass-card rounded-full px-6 py-3 flex items-center justify-between transition-all duration-300 ${isScrolled ? 'mx-0' : 'mx-4'}`}>
-          <Link to="/" className="text-xl font-bold tracking-tighter">
-            ANU<span className="text-brand-primary">RAG</span>
+    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ${isScrolled ? 'py-4' : 'py-8'}`}>
+      <div className="container mx-auto px-6 max-w-7xl">
+        <div className={`backdrop-blur-2xl bg-white/70 dark:bg-black/60 border border-white/20 dark:border-white/5 rounded-full px-8 py-3.5 flex items-center justify-between transition-all duration-700 ${isScrolled ? 'shadow-lg shadow-black/5 dark:shadow-white/5' : ''}`}>
+          <Link to="/" className="text-xl font-bold tracking-tighter hover:opacity-70 transition-opacity">
+            ANURAG<span className="text-brand-primary">.</span>
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-10">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium hover:text-brand-primary transition-colors duration-200"
+                className={`text-xs font-medium tracking-widest uppercase transition-all duration-500 hover:text-brand-primary ${activeSection === link.id ? 'text-brand-primary scale-110' : 'text-text-secondary'}`}
               >
                 {link.name}
               </a>
             ))}
+            <div className="w-[1px] h-4 bg-neutral-200 dark:bg-neutral-800" />
             <button
               onClick={toggleTheme}
-              className="p-2 rounded-full hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+              className="p-2 rounded-full hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-all duration-500 text-brand-primary"
               aria-label="Toggle theme"
             >
-              {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={isDarkMode ? 'sun' : 'moon'}
+                  initial={{ rotate: -90, opacity: 0 }}
+                  animate={{ rotate: 0, opacity: 1 }}
+                  exit={{ rotate: 90, opacity: 0 }}
+                  transition={{ duration: 0.5, ease: [0.2, 0, 0, 1] }}
+                >
+                  {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}
+                </motion.div>
+              </AnimatePresence>
             </button>
           </div>
 

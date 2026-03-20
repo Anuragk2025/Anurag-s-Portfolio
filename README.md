@@ -1,78 +1,62 @@
-# Anurag Kaledhonkar | Creative Developer Portfolio
+# Anurag Kaledhonkar | Full Stack Developer Portfolio
 
-A premium, high-end digital portfolio built with a focus on minimalism, performance, and sophisticated motion. Inspired by Apple's design philosophy, this portfolio showcases my technical expertise and creative vision.
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Version](https://img.shields.io/badge/version-1.0.0-green.svg)
+![Build](https://img.shields.io/badge/build-passing-brightgreen.svg)
 
-## 🚀 Live Preview
-**[View Live Portfolio](https://space-portfolio-git-main-anuragk2025s-projects.vercel.app/)**
+A high-performance, recruiter-focused personal portfolio featuring Apple-inspired minimalist aesthetics, dynamic GitHub integration, and impact-driven project narratives. Designed to showcase technical depth, scalability, and design-centric engineering.
 
-![Hero Section](docs/screenshots/hero.png)
+[**Live Preview**](https://space-portfolio-git-main-anuragk2025s-projects.vercel.app/)
 
----
+## ✨ Key Features
 
-## ✨ Features
+- **Recruiter-Focused Hero**: Prominent personal branding with clear CTAs (Resume, Projects, Contact).
+- **Impact-Driven Case Studies**: Project cards that lead with measurable impact statements and deep-dive technical breakdowns.
+- **Dynamic GitHub Engine**: Real-time repository fetching and synchronization.
+- **Specialization Showcase**: "What I Build" section highlighting core expertise in Full-stack, Interactive UI, and AI.
+- **Premium UX/UI**: Apple-style minimalist design with smooth Framer Motion transitions and dark/light mode support.
+- **Optimized Performance**: Production-ready code with lazy loading, bundle splitting, and 100% build pass.
 
-- **Apple-Style Aesthetics**: A clean, minimalist design with a focus on typography and whitespace.
-- **Fluid UI & Motion**: Custom bezier curves for snappy yet smooth animations.
-- **Grid Patterns & Glassmorphism**: Subtle, premium background effects.
+## 📸 Screenshots
 
-![Skills & Projects](docs/screenshots/skills.png)
-- **Responsive Design**: Fully optimized for mobile, tablet, and desktop using fluid typography (`clamp`).
-- **Interactive Project Showcase**: Deep dives into technical projects with specialized hover states.
-- **Dark/Light Mode**: Seamless theme transitions with persistent state.
-- **Performance Optimized**: Built with Vite and React for near-instant load times.
+### Hero & Specialization
+![Hero Section](./docs/screenshots/hero.png)
 
----
+### What I Build
+![Specialization](./docs/screenshots/specialization.png)
 
-## 🛠️ Built With
+### Projects & Impact
+![Projects Showcase](./docs/screenshots/projects.png)
 
-- **Framework**: [React.js](https://reactjs.org/)
-- **Bundler**: [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Routing**: [React Router](https://reactrouter.com/)
+## 🛠️ Technology Stack
 
----
+- **Frontend**: React 18, Vite, Tailwind CSS
+- **Animations**: Framer Motion, Lucide Icons
+- **APIs**: GitHub REST API
+- **Deployment**: Vercel
 
-## 📸 Personalization
-
-This portfolio is fully personalized with:
-- **Profile Presence**: High-resolution profile integration in Hero and About sections.
-- **Contact Integration**: Live email and social media links (LinkedIn, GitHub).
-- **Project Discovery**: Automatic sync with GitHub repositories.
-
----
-
-## 🛠️ Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js 18+
+- Node.js (v18+)
 - npm or yarn
 
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Anuragk2025/space-portfolio.git
+   git clone https://github.com/Anuragk2025/Anurag-s-Portfolio.git
    ```
 2. Install dependencies:
    ```bash
    npm install
    ```
-3. Start the development server:
+3. Run in development mode:
    ```bash
    npm run dev
    ```
 
-### Build for Production
-```bash
-npm run build
-```
-
----
-
 ## 📄 License
-MIT License. Feel free to use this as inspiration for your own professional presence.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-
-Developed with ❤️ by **Anurag Kaledhonkar**
+Built with ❤️ by [Anurag Kaledhonkar](https://www.linkedin.com/in/anurag-kaledhonkar-9148192a7/)
